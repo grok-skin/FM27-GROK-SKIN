@@ -1,0 +1,64 @@
+GROK SKIN License (All Rights Reserved)
+Copyright (c) 2026 Kwon (권순태). All rights reserved.
+
+This is NOT an open source license.
+
+==================== 한국어 ====================
+
+허용
+- 공식 배포처에서 받은 GROK SKIN을 개인 용도로 설치하고 사용하는 것
+- 공식 배포 페이지의 주소를 공유하는 것
+
+금지 (제작자의 사전 서면 허락이 없는 경우)
+- 파일 전체 또는 일부를 다른 곳에 다시 올리거나 배포하는 것
+- 무단으로 수정하거나 수정한 버전을 배포하는 것
+- 설치기, 스킨 파일, 이미지를 다른 스킨이나 프로그램에 넣는 것
+- 판매하거나 유료 서비스에 포함하는 것
+- 제작자 표시, 공식 주소, 버전 표시를 지우거나 바꾸는 것
+출처를 적거나 무료로 배포해도 허락 없이는 금지됩니다.
+제작자가 답하지 않은 것은 허락이 아닙니다.
+
+==================== English ====================
+
+Permitted
+- Installing and using GROK SKIN from an official source for personal use
+- Sharing a link to the official release page
+
+Prohibited without prior written permission from the author
+- Re-uploading or distributing all or any part of the files
+- Modifying the files without permission, or distributing modified versions
+- Including the installer, skin files or images in another skin or program
+- Selling the files or including them in a paid service
+- Removing or changing the author credit, official links or version information
+These rules apply even if credit is given or the files are shared for free.
+A lack of response from the author is not permission.
+
+==================== 简体中文 ====================
+
+允许
+- 从官方渠道下载 GROK SKIN，并供个人安装和使用
+- 分享官方发布页面的链接
+
+未经作者事先书面许可，禁止
+- 重新上传或分发全部或部分文件
+- 擅自修改文件，或发布修改版
+- 将安装程序、皮肤文件或图片放入其他皮肤或程序
+- 出售，或包含在付费服务中
+- 删除或更改作者信息、官方链接或版本信息
+即使注明出处或免费分享，未经许可同样禁止。
+作者未回复不代表已获许可。
+
+==================== Notes ====================
+
+1. GitHub: Viewing and forking through GitHub's own features, as allowed by
+   the GitHub Terms of Service, is not restricted here. No other rights are granted.
+2. Third-party material: This license covers only the author's own work.
+   Paperlogy is under the SIL Open Font License 1.1. Other contributed or
+   permitted material belongs to its respective owners.
+3. Football Manager and its original files belong to Sports Interactive and SEGA.
+   GROK SKIN is an unofficial fan project and is not affiliated with them.
+4. The files are provided "as is", without warranty of any kind.
+5. If the translations differ, the Korean text applies.
+
+Official site: https://grok-skin.kwounsun-tae.workers.dev/
+Official releases: https://github.com/grok-skin/FM27-GROK-SKIN/releases/latest
