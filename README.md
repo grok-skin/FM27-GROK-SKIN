@@ -17,7 +17,7 @@ GROK SKIN의 공식 배포 저장소입니다. Windows용 Steam과 Xbox 앱(PC G
 기능 소개와 업데이트 노트, 버그 제보는 공식 사이트에 있습니다.
 https://grok-skin.kwounsun-tae.workers.dev/
 
-> **무단 수정 및 재배포 금지**
+> > **무단 수정 및 재배포 금지**<br>
 > 출처를 적거나 무료로 배포해도 허락 없이는 금지됩니다. 최신 공식 버전만 지원합니다.
 > 자세한 내용은 [LICENSE](LICENSE)를 확인하세요.
 
@@ -34,7 +34,7 @@ This is the official release repository for GROK SKIN. It supports Steam and the
 Features, release notes and bug reports are on the official site.
 https://grok-skin.kwounsun-tae.workers.dev/?lang=en
 
-> **Do not modify or re-upload**
+> **Do not modify or re-upload**<br>
 > This applies even if you give credit or share it for free. Only the latest official version is supported.
 > See [LICENSE](LICENSE) for details.
 
@@ -50,7 +50,7 @@ https://grok-skin.kwounsun-tae.workers.dev/?lang=en
 
 皮肤文字仅支持韩语和英语。
 
-> **禁止擅自修改或重新发布**
+> **禁止擅自修改或重新发布**<br>
 > 即使注明出处或免费分享，未经许可同样禁止。仅支持官方最新版本。
 > 详情请查看 [LICENSE](LICENSE)。
 
