@@ -15,7 +15,7 @@ GROK SKIN의 공식 배포 저장소입니다. Windows용 Steam과 Xbox 앱(PC G
 3. `설치하기 (Install).bat`을 실행하고 사이드바와 해상도를 고른 뒤 **설치하기**를 누르세요.
 
 기능 소개와 업데이트 노트, 버그 제보는 공식 사이트에 있습니다.
-https://grok-skin.kwounsun-tae.workers.dev/
+https://grokskin.com
 
 > > **무단 수정 및 재배포 금지**<br>
 > 출처를 적거나 무료로 배포해도 허락 없이는 금지됩니다. 최신 공식 버전만 지원합니다.
@@ -32,7 +32,7 @@ This is the official release repository for GROK SKIN. It supports Steam and the
 3. Run `설치하기 (Install).bat`, choose a sidebar and resolution, then press **Install**.
 
 Features, release notes and bug reports are on the official site.
-https://grok-skin.kwounsun-tae.workers.dev/?lang=en
+https://grokskin.com/?lang=en
 
 > **Do not modify or re-upload**<br>
 > This applies even if you give credit or share it for free. Only the latest official version is supported.
