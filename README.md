@@ -54,21 +54,4 @@ Features, release notes and bug reports are on the official site. https://groksk
 
 ---
 
-GROK SKIN is an unofficial fan project and is not affiliated with Sports Interactive, SEGA or xAI.
-## 简体中文
-
-这是 GROK SKIN 的官方发布仓库，支持 Windows 版 Steam 和 Xbox 应用（PC Game Pass）。
-
-1. 打开上方链接，在 **Assets** 中下载以 `FM27_grok_V` 开头的 zip。`Source code` 不是皮肤文件。
-2. 关闭游戏，将 zip 解压到新文件夹。
-3. 运行 `설치하기 (Install).bat`，选择侧边栏和分辨率，然后点击**安装**。
-
-皮肤文字仅支持韩语和英语。
-
-> **禁止擅自修改或重新发布**<br>
-> 即使注明出处或免费分享，未经许可同样禁止。仅支持官方最新版本。
-> 详情请查看 [LICENSE](LICENSE)。
-
----
-
 GROK SKIN is an unofficial fan project and is not affiliated with Sports Interactive or SEGA.
